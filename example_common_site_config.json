@@ -1,0 +1,10 @@
+{
+  "_comment": "sites/common_site_config.json  –  bench-level defaults, applies to ALL sites",
+
+  "use_r2": 1,
+  "r2_bucket": "my-erpnext-files",
+  "r2_endpoint": "https://<ACCOUNT_ID>.r2.cloudflarestorage.com",
+  "r2_access_key": "<R2_ACCESS_KEY_ID>",
+  "r2_secret_key": "<R2_SECRET_ACCESS_KEY>",
+  "r2_public_base_url": "https://cdn.yourdomain.com"
+}
